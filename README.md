@@ -157,5 +157,10 @@ http://localhost:8080
 ---
 
 ## 👨‍💻 Author
+**Prajwal Teradal**
+
+- GitHub: https://github.com/Prajwal-Teradal
+- LinkedIn: https://www.linkedin.com/in/prajwal-teradal-b25997298/
+- Email: prajwalteradal2005@gmail.com
 
 Developed as a backend learning project to understand secure application development using Spring Boot.
